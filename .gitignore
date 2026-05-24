@@ -1,6 +1,7 @@
 # Android
 *.apk
 *.ap_
+*.aab
 *.dex
 *.class
 bin/
@@ -15,14 +16,6 @@ local.properties
 captures/
 .externalNativeBuild/
 .cxx/
-**/com/
-crisislens-android/gradle/wrapper
-crisislens-android/gradlew
-crisislens-android/gradlew.bat
-crisislens-android/settings.gradle.kts
-crisislens-android/gradle.properties
-crisislens-android/build.gradle.kts
-crisislens-android/app/build.gradle.kts
 
 # Python / Backend (no longer used)
 crisislens-backend/
@@ -58,6 +51,7 @@ data/
 # Signing / secrets
 *.keystore
 *.jks
+crisislens-release.jks
 google-services.json
 
 PROJECT_CONTEXT_V2.md
